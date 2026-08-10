@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="shortcut icon" href="./img/logo.jpg" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/3070f50091.js" crossorigin="anonymous"></script>
+    <title>Glow by Michell | Inicio</title>
+</head>
+
+<style>
+    :root {
+    --color-background: #0a0a0a;
+    --font-color: #ffffff;
+    --color-transparente: rgba(0, 0, 0, 0.6);
+    --color-overlay: rgba(0, 0, 0, 0.4);
+}
+
+* {
+    font-family: "Oswald", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--font-color);
+}
+
+/* --- HEADER --- */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 3rem;
+    width: 100%;
+    max-width: 1200px;
+    background-color: var(--color-transparente);
+    backdrop-filter: blur(10px);
+    border-radius: 0 0 12px 12px;
+}
+
+header .logo-title h1 {
+    font-size: 1.8rem;
+    color: var(--font-color);
+}
+
+header .title-navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+}
+
+.title-navbar ul a {
+    text-decoration: none;
+    color: var(--font-color);
+    font-size: 1.2rem;
+    transition: opacity 0.3s ease;
+}
+
+.title-navbar ul a:hover {
+    opacity: 0.8;
+}
+
+/* --- HERO SECTION --- */
+.header-section-1 {
+    background: linear-gradient(var(--color-overlay), var(--color-overlay)), url('../img/bg1.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    max-width: 1000px;
+}
+
+.home-content h2 {
+    font-size: 3.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.home-content p {
+    font-size: 1.25rem;
+    text-align: center;
+    font-weight: 300;
+}
+
+/* --- SECCIONES GENERALES --- */
+.section {
+    padding: 5rem 10%;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.section-about-us {
+    background-color: #121212;
+}
+
+.section-about-us img {
+    width: 35%;
+    max-width: 300px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.section-about-us h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.section-about-us p {
+    font-size: 1.3rem;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+/* --- COMPONENTES REUTILIZABLES --- */
+.btn-primary {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--font-color);
+    border: 2px solid var(--font-color);
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 50px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    margin-top: 1.5rem; /* Margen superior predeterminado para dar aire al texto anterior */
+}
+
+/* EFECTO HOVER UNIVERSAL */
+.btn-primary:hover {
+    background-color: var(--font-color);
+    color: var(--color-background);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+/* EFECTO ACTIVE UNIVERSAL */
+.btn-primary:active {
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+/* --- SECCIÓN NUESTROS SERVICIOS --- */
+.section-our-services {
+    background-color: #181818;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.services-header {
+    text-align: center;
+    max-width: 800px;
+    margin-bottom: 3rem;
+}
+
+.services-header h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.services-header p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* CONTENEDOR GRID: 3 COLUMNAS */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* ESTILO DE TARJETA */
+.card {
+    background-color: #121212;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.card p {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #ccc;
+    flex-grow: 1; /* Permite que el contenido ocupe el espacio vertical de forma uniforme */
+}
+
+/* Adaptación responsive para pantallas medianas y pequeñas */
+@media (max-width: 992px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- FOOTER --- */
+footer {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    gap: 2rem;
+    background-color: #050505;
+}
+
+footer img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.footer-content {
+    max-width: 800px;
+}
+
+.footer-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.contacto-redes {
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.contacto-redes ul {
+    list-style: none;
+    margin-top: 0.5rem;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.social-icons a {
+    color: var(--font-color);
+    font-size: 1.8rem;
+    transition: transform 0.2s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+}
+</style>
+
+<body>
+    <main>
+        <div class="header-section-1">
+            <header>
+                <div class="logo-title">
+                    <h1>Glow by Michell</h1>
+                </div>
+                <div class="title-navbar">
+                    <nav>
+                        <ul>
+                            <li><a href="#">Inicio</a></li>
+                            <li><a href="#about">Sobre Nosotros</a></li>
+                            <li><a href="#services">Nuestros Servicios</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+            <section class="section-home">
+                <div class="home-content">
+                    <h2>Tu estudio de confianza en Ciudad de México</h2>
+                    <p>En Glow by Michell creemos que cada persona tiene una esencia única que merece ser resaltada. Creamos un espacio en Coyoacán donde puedas consentirte, cuidar tu imagen y encontrar servicios de belleza pensados especialmente para ti, siempre con una atención cercana, profesional y de confianza.</p>
+                </div>
+            </section>
+        </div>
+
+        <section id="about" class="section-about-us section">
+            <img src="./img/sec1.jpg" alt="Instalaciones del estudio Glow by Michell">
+            <div class="about-content">
+                <div class="content-text">
+                    <h2>Sobre Nosotros</h2>
+                    <p>En Glow by Michell creemos que la belleza comienza con sentirte cómodo y seguro con tu propio estilo. Somos un estudio de belleza en Coyoacán, Ciudad de México, creado para ofrecer una atención personalizada y profesional en un ambiente moderno y acogedor. Nuestro objetivo es que cada cliente encuentre un servicio que se adapte a sus gustos, necesidades y personalidad, disfrutando de una experiencia en la que pueda consentirse y resaltar su esencia.</p>
+                </div>
+                <button class="btn-primary">Saber más</button>
+            </div>
+        </section>
+
+        <section id="services" class="section-our-services section">
+            <div class="services-header">
+                <h2>Nuestros Servicios</h2>
+                <p>Descubre nuestra gama completa de servicios diseñados para resaltar tu imagen y ofrecerte un momento de bienestar en Coyoacán.</p>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="./img/sv1.png" alt="Cortes de cabello">
+                    <h3>CORTES</h3>
+                    <p>Cortes de cabello para mujeres y hombres, adaptados a diferentes estilos, gustos y tipos de cabello. Desde opciones clásicas y sencillas hasta cortes modernos y personalizados, buscamos crear un look que refleje tu personalidad y te haga sentir cómodo con tu imagen.</p>
+                    <button class="btn-primary">Agendar Cita</button>
+                </div>
+
+                <div class="card">
+                    <img src="./img/sv2.png" alt="Tintes y Coloración">
+                    <h3>TINTES Y COLORACIÓN</h3>
+                    <p>Servicios de coloración para mujeres y hombres, desde cambios sutiles y naturales hasta tonos más atrevidos y modernos. Te ayudamos a encontrar una opción que se adapte a tu estilo y que permita resaltar tu imagen de manera personalizada.</p>
+                    <button class="btn-primary">Agendar Cita</button>
+                </div>
+
+                <div class="card">
+                    <img src="./img/sv3.png" alt="Peinados">
+                    <h3>PEINADOS</h3>
+                    <p>Peinados pensados principalmente para mujeres, desde estilos elegantes para eventos especiales hasta ondas, recogidos y opciones más relajadas para cualquier ocasión. También ofrecemos alternativas para hombres con cabello medio o largo.</p>
+                    <button class="btn-primary">Agendar Cita</button>
+                </div>
+
+                <div class="card">
+                    <img src="./img/sv4.png" alt="Maquillaje">
+                    <h3>MAQUILLAJE</h3>
+                    <p>Maquillaje personalizado para resaltar tus facciones y complementar tu estilo, ya sea para una ocasión especial, un evento o simplemente para consentirte. Trabajamos diferentes estilos de acuerdo con tus preferencias.</p>
+                    <button class="btn-primary">Agendar Cita</button>
+                </div>
+
+                <div class="card">
+                    <img src="./img/sv5.png" alt="Servicios de Uñas">
+                    <h3>UÑAS</h3>
+                    <p>Servicios de manicure, pedicure y aplicación de uñas pensados para cuidar tus manos y pies mientras expresas tu estilo. Puedes elegir entre diferentes formas, diseños, colores y acabados.</p>
+                    <button class="btn-primary">Agendar Cita</button>
+                </div>
+
+                <div class="card">
+                    <img src="./img/sv6.png" alt="Cuidado Facial">
+                    <h3>CUIDADO FACIAL</h3>
+                    <p>Tratamientos faciales enfocados en el cuidado y bienestar de la piel. Cada servicio busca brindar un momento de relajación y cuidado personal, ayudando a mantener una apariencia fresca y saludable.</p>
+                    <button class="btn-primary">Agendar Cita</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="./img/logo.jpg" alt="Logo de Glow by Michell">
+        <div class="footer-content">
+            <h2>Contáctanos</h2>
+            <p>Visítanos en nuestro estudio en Coyoacán para brindarte la mejor atención personalizada.</p>
+            <div class="contacto-redes">
+                <div class="contacto-info">
+                    <h3>Medios de Contacto</h3>
+                    <ul>
+                        <li>Correo: glowbymichell@hotmail.com</li>
+                        <li>Teléfono: (+52) 55 1234 5678</li>
+                    </ul>
+                </div>
+                <div class="redes-info">
+                    <h3>Redes Sociales</h3>
+                    <ul class="social-icons">
+                        <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
